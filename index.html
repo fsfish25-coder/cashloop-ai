@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>CashLoop AI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #0f172a;
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 15px;
+    }
+
+    button {
+      background: gold;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #details {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>💰 فكرة اليوم للربح</h1>
+
+<div class="card">
+  <h2>بيع منتجات ترند من TikTok</h2>
+  <p>💵 ربح متوقع: 50$ يومياً</p>
+  <p>⏱️ الوقت: 30 دقيقة</p>
+  <button onclick="showDetails()">ابدأ الآن</button>
+</div>
+
+<div id="details" class="card">
+  <h2>📋 الخطوات:</h2>
+  <ol style="text-align:right">
+    <li>افتح TikTok وابحث عن منتجات ترند</li>
+    <li>ادخل موقع AliExpress</li>
+    <li>أعد نشر الفيديو مع رابط المنتج</li>
+  </ol>
+
+  <button onclick="copyText()">نسخ النص</button>
+</div>
+
+<script>
+function showDetails() {
+  document.getElementById("details").style.display = "block";
+}
+
+function copyText() {
+  try {
+    navigator.clipboard.writeText("أفضل منتج اليوم 🔥 اطلب الآن قبل نفاد الكمية!");
+    alert("تم النسخ ✔");
+  } catch (e) {
+    alert("انسخ النص يدويًا");
+  }
+}
+</script>
+
+</body>
+</html>
